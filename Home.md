@@ -3,141 +3,59 @@
 **Official Channels:** GitHub (`github.com/tolgakaraofficial`) | Medium (`medium.com/@tolgakaraoffciall`) | YouTube (`YouTube/karprimetechnologyacademy`) | LinkedIn (`linkedin.com/in/tolga-kara-53b953323`)  
 **Horizon:** 1,000-Year *Sui Generis* Digital Civilization and Post-Quantum Sovereign Core
 
----### ALBIS Mimari Akış Şeması
+---------
 
-> Bu şema, 6 katmanlı ALBIS hiyerarşisinin, kuantum güvenliğinin (Kyber-1024, Lean 4) ve veri tünellerinin (Sub-10, Ghost ID) birbirleriyle olan dinamik etkileşimini görselleştirir.
+### ALBIS Architecture & Navigation Flow
+
+> **Ecosystem Roadmap:** This schematic illustrates the transition from official access channels (*ALBIS Archive Tree*) into the 6-tier sovereign core, culminating in the 100-volume Constitutional Compendium.
 
 ```mermaid
-%%{init: {'theme': 'dark', 'themeVariables': { 'primaryColor': '#00dcff', 'edgeLabelBackground':'#111', 'tertiaryColor': '#111', 'fontSize': '14px', 'fontFamily': 'monospace'}}}%%
 graph TD
-    %% Define main layers (Subgraphs)
-    subgraph External [Dış Dünya ve Sınır]
-        Internet((Dış Ağlar / İnternet))
-        direction TB
-        DDoS[DDoS / Bot Saldırıları]
-        Recon[OSINT / Tarama]
+    %% Phase 1: Archive Tree & Official Links
+    subgraph Phase1 [ALBIS Archive Tree & Links]
+        GH[GitHub: tolgakaraofficial]
+        MD[Medium: @tolgakaraofficiall]
+        YT[YouTube: Karprime Academy]
+        LI[LinkedIn Professional Profile]
     end
 
-    subgraph ALBIS_Core [ALBIS ÇEKİRDEK HİYERARŞİSİ (Sui Generis)]
-        direction TB
-        A1(<u>ALBIS-1</u><br/>Sınır İstihbaratı)
-        A2(<u>ALBIS-2</u><br/>DePIN Uç Ordu)
-        A3(<u>ALBIS-3</u><br/>İç Anomali ve Wolverine)
-        A4(<u>ALBIS-4</u><br/>Yargısal Multi-Sig)
-        A5(<u>ALBIS-5</u><br/>Finansal TWAP Muhasebe)
-        A6(<u>ALBIS-6</u><br/>Stratejik Öngörü - Nostradamus)
+    %% Phase 2: Visual Core Engine (The Bridge)
+    subgraph Phase2 [Sui Generis Core Architecture]
+        A1[ALBIS-1: Border Intelligence] --> A2[ALBIS-2: DePIN Edge Army]
+        A2 --> A3[ALBIS-3: Wolverine Sentinel]
+        A3 --> A4[ALBIS-4: Judiciary Multi-Sig]
+        A4 --> A5[ALBIS-5: Financial TWAP]
+        A5 --> A6[ALBIS-6: Nostradamus Foresight]
     end
 
-    subgraph Security_Ring [Kritik Güvenlik Katmanları]
-        Kyber[Kyber-1024 Post-Quantum Zırh]
-        Lean4[Lean 4 Matematiksel İspat]
-        ZK_Sand[ZK-Sandbox Karantina]
+    %% Phase 3: The 100-Volume Constitution
+    subgraph Phase3 [The 100-Volume Master Constitution]
+        C1[Part I: Karprime Manifesto & Volumes 1-15]
+        C2[Part II-VI: Post-Quantum & Sovereign Core]
     end
 
-    subgraph Data_Flow [İletişim ve Gizlilik Kanalları]
-        Sub10[Sub-10 Görünmez Tüneller]
-        Ghost[Ghost ID Sıfır Veri]
-    end
+    %% Flow Connections
+    GH --> Phase2
+    MD --> Phase2
+    YT --> Phase2
+    LI --> Phase2
 
-    %% Main Traffic Flow
-    Internet --> DDoS
-    Internet --> Recon
-    DDoS --> A1
-    Recon --> A1
-    
-    %% Internal Engine Logic Flow
-    A1 -.->|Tehdit Süzgeci| A2
-    A2 --> A3
-    A3 -.->|Polimorfik Kod Mutasyonu| A3
-    A3 --> A4
-    A4 -->|Konsensüs Onayı| A5
-    A5 -.->|Ekonomik Döngü| A6
-    A6 -.->|Stratejik Telemetri| A3
-
-    %% Security Enforcements
-    Kyber -.-> ALBIS_Core
-    A6 -.->|Simülasyon Sonuçları| Lean4
-    Lean4 -.->|Anayasal Uyumluluk| ALBIS_Core
-    
-    A3 -.->|Şüpheli Modül| ZK_Sand
-    Sub10 -.-> Ghost
-    Ghost -.-> ALBIS_Core
-
-    %% Styling Classes
-    classDef sGeneris fill:#005555,stroke:#00ffff,stroke-width:2px,color:#ffffff,rx:10,ry:10;
-    classDef secLayer fill:#1a1a2e,stroke:#e94560,stroke-width:1px,color:#e0e0e0;
-    classDef extThreat fill:#320000,stroke:#ff0000,stroke-width:2px,stroke-dasharray: 5 5,color:#ff9999;
-    classDef dataTunnel fill:#0f3460,stroke:#00bcd4,stroke-width:1px,stroke-dasharray: 3 3,color:#b3e5fc;
-
-    %% Assign classes to nodes
-    class A1,A2,A3,A4,A5,A6 sGeneris;
-    class Kyber,Lean4,ZK_Sand secLayer;
-    class DDoS,Recon extThreat;
-    class Sub10,Ghost dataTunnel;
-    class Internet fill:#000,stroke:#fff,stroke-width:1px;
-
-## PREAMBLE AND CONSTITUTIONAL SCOPE
-
-This compendium establishes the foundational constitution of an autonomous, sovereign digital state architecture—isolated entirely from external networks (*Air-Gapped*), self-governing, mathematically sealed via **Lean 4** formal verification, and protected by the 6-tier **ALBIS** hierarchy. Designed to transcend traditional centralized intelligence systems and cloud-dependent infrastructures, it enforces a 1,000-year operational horizon resistant to post-quantum cryptographic threats and adversarial mapping.
-
----%%{init: {'theme': 'dark', 'themeVariables': { 'primaryColor': '#00dcff', 'edgeLabelBackground':'#111', 'tertiaryColor': '#111'}}}%%
-graph TD
-    %% Define main layers
-    subgraph External_Threats [DIŞ TEHDİTLER VE SINIR]
-        DDoS(DDoS / BOT ATALARI)
-        Recon(OSINT TARAMA)
-    end
-
-    subgraph ALBIS_Core [ALBIS ÇEKİRDEK HİYERARŞİSİ - Sui Generis]
-        direction TB
-        A1(<u>ALBIS-1</u><br/>SINIR İSTİHBARATI)
-        A2(<u>ALBIS-2</u><br/>DePIN UÇ ORDU)
-        A3(<u>ALBIS-3</u><br/>İÇ ANOMALİ / WOLVERINE)
-        A4(<u>ALBIS-4</u><br/>YARGISAL MULTI-SIG)
-        A5(<u>ALBIS-5</u><br/>FİNANSAL MUHASEBE)
-        A6(<u>ALBIS-6</u><br/>NOSTRADAMUS STRATEJİK ÖNGÖRÜ)
-    end
-
-    %% Define specialized filters and armors
-    subgraph Security_Ring [GÜVENLİK HALKALARI]
-        Kyber(KYBER-1024 POST-QUANTUM)
-        Lean4(LEAN 4 MATEMATİKSEL KESİNLİK)
-        ZK_Sand(ZK-SANDBOX KARANTİNA)
-    end
-
-    subgraph Data_Flow [VERİ AKIŞ VE TÜNELLER]
-        Sub10(SUB-10 GÖRÜNMEZ TÜNELLER)
-        Ghost(GHOST ID)
-    end
-
-    %% Connections representing defense and flow
-    DDoS --> A1
-    Recon --> A1
-    
-    A1 -.->|Tehdit Süzgeci| A2
-    A2 --> A3
-    A3 -.->|Polimorfik Kod| A6
-    A3 --> A4
-    A4 -->|Konsensüs Onayı| A5
-    A5 -.->|DC Token Döngüsü| A6
-    
-    %% Security and armor links
-    Kyber -.-> ALBIS_Core
-    Lean4 -.-> ALBIS_Core
-    A6 -.->|Simülasyon Sonuçları| Lean4
-    
-    A3 -.->|Dış Modül Testi| ZK_Sand
-    Sub10 -.-> Ghost
-    Ghost -.-> ALBIS_Core
+    A6 -.->|Lean 4 Verification & Seal| Phase3
+    C1 --> C2
 
     %% Styling
-    classDef sGeneris fill:#1a1,stroke:#0f0,stroke-width:2px,color:#fff;
-    classDef secLayer fill:#112,stroke:#00dcff,stroke-width:1px,color:#afc;
-    classDef extThreat fill:#222,stroke:#f00,stroke-width:2px,stroke-dasharray: 5 5,color:#f99;
-    
-    class A1,A2,A3,A4,A5,A6 sGeneris;
-    class Kyber,Lean4,ZK_Sand secLayer;
-    class DDoS,Recon extThreat;
+    classDef linkBox fill:#0f3460,stroke:#00bcd4,stroke-width:1px,color:#fff;
+    classDef coreBox fill:#005555,stroke:#00ffff,stroke-width:2px,color:#fff;
+    classDef constBox fill:#1a1a2e,stroke:#e94560,stroke-width:1px,color:#fff;
+
+    class GH,MD,YT,LI linkBox;
+    class A1,A2,A3,A4,A5,A6 coreBox;
+    class C1,C2 constBox;
+
+### ALBIS Architecture & Navigation Flow
+
+> **Ecosystem Roadmap:** This schematic illustrates the transition from official access channels (*ALBIS Archive Tree*) into the 6-tier sovereign core, culminating in the 100-volume Constitutional Compendium.
+
 
 ## PART I: KARPRIME TECHNOLOGY ACADEMY & EDUCATIONAL MANIFESTO (Volumes 1 – 15)
 
