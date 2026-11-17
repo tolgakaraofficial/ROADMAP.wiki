@@ -7,33 +7,6 @@
 ### Volumes 46 - 52: Lean 4 Formal Verification & Zero-PII Enforcements
 * **Article 46.1 (Compile-Time Financial & Structural Proofs):** Core financial matrices, consensus rules, and cryptographic circuits must be mathematically proven in **Lean 4** prior to deployment, eliminating logical bugs and zero-day exploits at compile time.
 
-```lean
--- Lean 4 Formal Verification Schema: ALBIS Immutable 50/50 Revenue & Token Split
-def verify_token_distribution (total_supply : Nat) (treasury creator : Nat) : Prop :=
-  treasury = total_supply / 2 ∧
-  creator = total_supply / 2 ∧
-  (treasury + creator = total_supply)
-
-theorem distribution_is_fair (S : Nat) (h : S % 2 = 0) :
-  verify_token_distribution S (S / 2) (S / 2) := by
-  unfold verify_token_distribution
-  refine ⟨rfl, rfl, ?_⟩
-  omega
-
--- Lean 4 Formal Verification Schema: Zero-PII Ghost ID Enforcement
-structure SessionPacket where
-  zk_proof_hash : String
-  contains_ip   : Bool
-  contains_phone: Bool
-
-def is_valid_ghost_session (p : SessionPacket) : Prop :=
-  p.contains_ip = false ∧ p.contains_phone = false ∧ p.zk_proof_hash ≠ ""
-
-theorem ghost_id_privacy_invariant (p : SessionPacket) (h : is_valid_ghost_session p) :
-  ¬(p.contains_ip = true ∨ p.contains_phone = true) := by
-  rcases h with ⟨h_ip, h_phone, _⟩
-  simp [h_ip, h_phone]
-
 Volumes 53 - 60: Post-Quantum Cryptographic Lattice & Key Rotation
 Article 53.1 (Kyber-1024 Sovereign Shield): All inter-engine communications, state transitions, and archival storage layers must be encapsulated within CRYSTALS-Kyber-1024 lattice cryptography to neutralize Shor's and Grover's quantum algorithms.
 
