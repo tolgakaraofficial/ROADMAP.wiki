@@ -9,48 +9,7 @@
 
 > **Ecosystem Roadmap:** This schematic illustrates the transition from official access channels (*ALBIS Archive Tree*) into the 6-tier sovereign core, culminating in the 100-volume Constitutional Compendium.
 
-```mermaid
-graph TD
-    %% Phase 1: Archive Tree & Official Links
-    subgraph Phase1 [ALBIS Archive Tree & Links]
-        GH[GitHub: tolgakaraofficial]
-        MD[Medium: @tolgakaraofficiall]
-        YT[YouTube: Karprime Academy]
-        LI[LinkedIn Professional Profile]
-    end
 
-    %% Phase 2: Visual Core Engine (The Bridge)
-    subgraph Phase2 [Sui Generis Core Architecture]
-        A1[ALBIS-1: Border Intelligence] --> A2[ALBIS-2: DePIN Edge Army]
-        A2 --> A3[ALBIS-3: Wolverine Sentinel]
-        A3 --> A4[ALBIS-4: Judiciary Multi-Sig]
-        A4 --> A5[ALBIS-5: Financial TWAP]
-        A5 --> A6[ALBIS-6: Nostradamus Foresight]
-    end
-
-    %% Phase 3: The 100-Volume Constitution
-    subgraph Phase3 [The 100-Volume Master Constitution]
-        C1[Part I: Karprime Manifesto & Volumes 1-15]
-        C2[Part II-VI: Post-Quantum & Sovereign Core]
-    end
-
-    %% Flow Connections
-    GH --> Phase2
-    MD --> Phase2
-    YT --> Phase2
-    LI --> Phase2
-
-    A6 -.->|Lean 4 Verification & Seal| Phase3
-    C1 --> C2
-
-    %% Styling
-    classDef linkBox fill:#0f3460,stroke:#00bcd4,stroke-width:1px,color:#fff;
-    classDef coreBox fill:#005555,stroke:#00ffff,stroke-width:2px,color:#fff;
-    classDef constBox fill:#1a1a2e,stroke:#e94560,stroke-width:1px,color:#fff;
-
-    class GH,MD,YT,LI linkBox;
-    class A1,A2,A3,A4,A5,A6 coreBox;
-    class C1,C2 constBox;
 
 ### ALBIS Architecture & Navigation Flow
 
